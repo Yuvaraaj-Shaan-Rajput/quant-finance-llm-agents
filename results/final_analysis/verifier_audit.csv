@@ -1,0 +1,7 @@
+task_id,domain,case,exec_passed,schema_valid,invariants_passed,numerically_valid,finance_passed,failure_reason
+opt_bs_01,option_pricing,reference_valid,True,True,True,True,True,
+opt_bs_01,option_pricing,silent_semantic_bug,True,True,True,False,False,numerical_error
+risk_var_01,portfolio_risk,reference_valid,True,True,True,True,True,
+risk_var_01,portfolio_risk,silent_semantic_bug,True,True,False,False,False,financial_invariant_violation
+fi_bond_01,fixed_income,reference_valid,True,True,True,True,True,
+fi_bond_01,fixed_income,silent_semantic_bug,True,True,False,False,False,financial_invariant_violation

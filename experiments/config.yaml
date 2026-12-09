@@ -1,0 +1,23 @@
+experiment_name: "qf_scaffold_ablation_v1"
+runner_mode: "mock"             # "mock" (free local fault-injection) or "live" (real OpenAI-compatible API)
+
+model:
+  name: "mock-model"            # For live mode, e.g. "gpt-4o-mini"
+  endpoint: "http://127.0.0.1:8765/v1"
+  api_key_env: "OPENAI_API_KEY"
+  temperature: 0.0
+  max_output_tokens: 4000       # Matches Agenthon Track 1 output cap
+
+modes: ["a0", "a1", "a2"]
+budgets: [1, 3]                 # Max attempts grid (A0 always runs at 1)
+mock_behaviors: ["pass", "fail_once", "always_fail"]
+seeds: [42]
+task_timeout_sec: 120
+base_mock_port: 8810
+
+paths:
+  manifest: "benchmarks/manifest.json"
+  agent_script: "agent/agent.py"
+  mock_server: "agent/mock_server.py"
+  output_root: "results/experiment_runs"
+  analysis_root: "results/final_analysis"

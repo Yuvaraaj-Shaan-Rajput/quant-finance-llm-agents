@@ -1,0 +1,28 @@
+﻿{
+  "benchmark_version": "1.0",
+  "official_unit": {
+    "task_id": "t1-EXAMPLE-bs-greeks-pde",
+    "domain": "derivatives_pde",
+    "task_dir": "units/t1-EXAMPLE-bs-greeks-pde"
+  },
+  "domain_tasks": [
+    {
+      "task_id": "opt_bs_01",
+      "domain": "option_pricing",
+      "task_dir": "benchmarks/tasks/opt_bs_01",
+      "verifier": "benchmarks/tasks/opt_bs_01/verify.py"
+    },
+    {
+      "task_id": "risk_var_01",
+      "domain": "portfolio_risk",
+      "task_dir": "benchmarks/tasks/risk_var_01",
+      "verifier": "benchmarks/tasks/risk_var_01/verify.py"
+    },
+    {
+      "task_id": "fi_bond_01",
+      "domain": "fixed_income",
+      "task_dir": "benchmarks/tasks/fi_bond_01",
+      "verifier": "benchmarks/tasks/fi_bond_01/verify.py"
+    }
+  ]
+}

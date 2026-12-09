@@ -1,0 +1,16 @@
+{
+  "task_id": "t1-EXAMPLE-bs-greeks-pde",
+  "mode": "a1",
+  "total_wall_sec": 0.51,
+  "total_prompt_tokens": 2507,
+  "total_completion_tokens": 140,
+  "total_tokens": 2647,
+  "num_attempts": 2,
+  "num_steps": 2,
+  "final_exit_code": 0,
+  "success": true,
+  "dominant_failure_class": "coding_execution",
+  "failure_classes_seen": [
+    "coding_execution"
+  ]
+}

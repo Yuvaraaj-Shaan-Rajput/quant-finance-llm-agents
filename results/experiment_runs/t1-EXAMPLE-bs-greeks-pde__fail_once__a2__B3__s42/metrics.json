@@ -1,0 +1,25 @@
+{
+  "run_id": "t1-EXAMPLE-bs-greeks-pde__fail_once__a2__B3__s42",
+  "runner_mode": "mock",
+  "task_id": "t1-EXAMPLE-bs-greeks-pde",
+  "domain": "derivatives_pde",
+  "behavior": "fail_once",
+  "mode": "a2",
+  "budget": 3,
+  "seed": 42,
+  "process_exit_code": 1,
+  "timed_out": false,
+  "harness_wall_sec": 1.085,
+  "agent_wall_sec": 0.55,
+  "prompt_tokens": 4027,
+  "completion_tokens": 182,
+  "total_tokens": 4209,
+  "num_attempts": 2,
+  "num_steps": 3,
+  "final_exit_code": 0,
+  "success": true,
+  "dominant_failure_class": "coding_execution",
+  "failure_classes_seen": [
+    "coding_execution"
+  ]
+}

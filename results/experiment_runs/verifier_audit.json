@@ -1,0 +1,68 @@
+[
+  {
+    "task_id": "opt_bs_01",
+    "domain": "option_pricing",
+    "case": "reference_valid",
+    "exec_passed": true,
+    "schema_valid": true,
+    "invariants_passed": true,
+    "numerically_valid": true,
+    "finance_passed": true,
+    "failure_reason": null
+  },
+  {
+    "task_id": "opt_bs_01",
+    "domain": "option_pricing",
+    "case": "silent_semantic_bug",
+    "exec_passed": true,
+    "schema_valid": true,
+    "invariants_passed": true,
+    "numerically_valid": false,
+    "finance_passed": false,
+    "failure_reason": "numerical_error"
+  },
+  {
+    "task_id": "risk_var_01",
+    "domain": "portfolio_risk",
+    "case": "reference_valid",
+    "exec_passed": true,
+    "schema_valid": true,
+    "invariants_passed": true,
+    "numerically_valid": true,
+    "finance_passed": true,
+    "failure_reason": null
+  },
+  {
+    "task_id": "risk_var_01",
+    "domain": "portfolio_risk",
+    "case": "silent_semantic_bug",
+    "exec_passed": true,
+    "schema_valid": true,
+    "invariants_passed": false,
+    "numerically_valid": false,
+    "finance_passed": false,
+    "failure_reason": "financial_invariant_violation"
+  },
+  {
+    "task_id": "fi_bond_01",
+    "domain": "fixed_income",
+    "case": "reference_valid",
+    "exec_passed": true,
+    "schema_valid": true,
+    "invariants_passed": true,
+    "numerically_valid": true,
+    "finance_passed": true,
+    "failure_reason": null
+  },
+  {
+    "task_id": "fi_bond_01",
+    "domain": "fixed_income",
+    "case": "silent_semantic_bug",
+    "exec_passed": true,
+    "schema_valid": true,
+    "invariants_passed": false,
+    "numerically_valid": false,
+    "finance_passed": false,
+    "failure_reason": "financial_invariant_violation"
+  }
+]

@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.log
+_verifier_audit_tmp/
+~$*
+

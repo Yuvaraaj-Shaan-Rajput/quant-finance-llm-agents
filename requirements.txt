@@ -1,0 +1,7 @@
+﻿openai
+pandas
+pyarrow
+numpy
+scipy
+matplotlib
+pyyaml

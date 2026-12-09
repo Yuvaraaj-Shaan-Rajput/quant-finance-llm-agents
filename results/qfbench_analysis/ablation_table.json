@@ -1,0 +1,29 @@
+[
+  {
+    "mode": "a0",
+    "label": "A0 One-shot",
+    "n_runs": 1,
+    "success_rate": 0.0,
+    "avg_attempts": 1.0,
+    "avg_total_tokens": 1187,
+    "avg_wall_sec": 2.3
+  },
+  {
+    "mode": "a1",
+    "label": "A1 Exec-Repair",
+    "n_runs": 1,
+    "success_rate": 1.0,
+    "avg_attempts": 1.0,
+    "avg_total_tokens": 1269,
+    "avg_wall_sec": 23.0
+  },
+  {
+    "mode": "a2",
+    "label": "A2 Struct-Debug",
+    "n_runs": 1,
+    "success_rate": 1.0,
+    "avg_attempts": 1.0,
+    "avg_total_tokens": 1269,
+    "avg_wall_sec": 2.8
+  }
+]
