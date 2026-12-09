@@ -55,11 +55,11 @@ Reproduce all 15 runs, 6 verifier audits, CSV tables, 4 PNG figures, and the int
     python experiments/build_dashboard.py
 
 Mapping to report artifacts:
-- Table 3 (Scaffold Ablation + Bootstrap 95% CIs): `results/final_analysis/ablation_summary.csv`
-- Fault-Recovery Matrix: `results/final_analysis/ablation_by_behavior.csv`
-- Table 4 (3-Domain Silent-Bug Audit): `results/final_analysis/verifier_audit.csv`
-- Figure 1 (Accuracy-Compute Tradeoff): `results/final_analysis/figures/fig2_accuracy_vs_compute.png`
-- Figure 2 (Silent Financial Failure Audit): `results/final_analysis/figures/fig4_silent_failure_audit.png`
+- Table 5 (Scaffold Ablation + Bootstrap 95% CIs): `results/final_analysis/ablation_summary.csv`
+- Table 6 (Fault-Recovery Matrix): `results/final_analysis/ablation_by_behavior.csv`
+- Table 7 (3-Domain Silent-Bug Audit): `results/final_analysis/verifier_audit.csv`
+- Figure 2 (Accuracy-Compute Tradeoff): `results/final_analysis/figures/fig2_accuracy_vs_compute.png`
+- Figure 3 (Silent Financial Failure Audit): `results/final_analysis/figures/fig4_silent_failure_audit.png`
 - Interactive Dashboards: `results/final_analysis/dashboard.html` and `analysis/dashboard.html`
 
 Single-unit smoke test (Windows PowerShell):
